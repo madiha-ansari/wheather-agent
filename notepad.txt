@@ -1,0 +1,18 @@
+Function Tool   gemini key use
+
+
+
+uv init .
+uv venv
+.venv\Scripts\activate
+uv add openai-agents python-dotenv
+
+openai agents sdk doc  topic tool
+
+
+
+tool 3 type
+ hosted tool      openai key use paid openai ka serber p host hoti ha 
+ Function tool    free used   gemini key used
+ agents_as_tool     
+ 
